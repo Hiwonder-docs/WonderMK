@@ -13,8 +13,13 @@ WonderMK
 
    docs/1_Quick_Start.md
    docs/2_Basic_Course.md
-   docs/3. Multimedia Course.md
-   docs/4_Raspberry_Pi_Development.md
-   docs/5_Jetson_Development.md
+   docs/3_Multimedia_Course.md
+   docs/4_OpenMV_Course.md
+   docs/5_AI_Vision_Course.md
+   docs/6_Network_Fundamentals_Course.md
+   docs/7_Touch_Function_Course.md
+   docs/8_CV_lite_Image_Processing_Course.md
+   docs/9_K230_Vision_Module_Test_Instructions.md
+   docs/10_Quick_Start_Guide_(Must_Read).md
    docs/Appendix.md
    Download <https://drive.google.com/drive/folders/1NDtM3609N5Q0PYVI-ImxerHnnlNXeIHu?usp=sharing >
