@@ -5882,6 +5882,7 @@ Move the model file to **This PC\CanMV\sdcard**.
 2. Click the icon in item 1 to connect the K230 development board. Then click the icon in item 2 in the image to run **Cat_and_dog_detection.py**.
 
 <img class="common_img" src="../_static/media/chapter_14/section_1/media/image61.png"/>
+
 **Effect:**
 
 <img class="common_img" src="../_static/media/chapter_14/section_1/media/image62.png"/>
