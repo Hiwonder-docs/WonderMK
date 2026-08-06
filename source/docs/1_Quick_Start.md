@@ -86,7 +86,7 @@ As flashing the image will format the SD card, back up any data on the card in a
 
 2) Select the corresponding drive letter. If the SD card drive letter is unknown, remove the card and open **This PC**. After inserting the card reader, the newly detected drive letter is the SD card drive letter.
 
->[!note]
+>[!NOTE]
 >
 >**If the SD card is detected by the system with multiple drive letters, select any one of them.**
 

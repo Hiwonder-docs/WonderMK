@@ -2238,7 +2238,7 @@ while True:
     )
 ```
 
-11. An RGB888 image object for display purposes is constructed. The image object is created via `image.Image()` with specified width, height and RGB888 format. The parameter `alloc=image.ALLOC_REF` denotes memory allocation in reference mode, while `data=balanced_np` associates the array data after white balance processing with the image object. Data copying is avoided through this mechanism for improved efficiency.
+11. An RGB888 image object for display purposes is constructed. The image object is created via `image.Image()` with specified width, height and RGB888 format. The parameter `alloc=image.ALLOC_REF` deNOTEs memory allocation in reference mode, while `data=balanced_np` associates the array data after white balance processing with the image object. Data copying is avoided through this mechanism for improved efficiency.
 
 ```python
     img_out = image.Image(image_shape[1], image_shape[0], image.RGB888,
@@ -3688,7 +3688,7 @@ sensor.run()
 
 6. The code involves definition of the camera intrinsic matrix. `camera_matrix` is a list of 9 elements representing the 3 × 3 camera intrinsic matrix stored in row-major order. The matrix contains intrinsic parameters such as the focal lengths `fx = 268.95` and `fy = 358.13`, and the principal point coordinates `cx = 154.71` and `cy = 125.79`. These parameters are obtained through camera calibration performed by capturing a checkerboard calibration board. They describe the optical characteristics of the camera and are essential for distortion correction.
 
->[!note]
+>[!NOTE]
 >**The calculation method for the camera intrinsic matrix and the distortion coefficients mentioned below is described in [8.33.5 Course Extension](#p8-33-5). The parameters here are pre-computed test values that can be used directly.**
 
 ```python
@@ -3767,7 +3767,7 @@ time.sleep_ms(100)
 ### 8.33.5 Course Extension
 
 1. The WonderMK module uses the GC2093 camera module, which has an 80° field of view and belongs to the **normal camera** type. The barrel/pincushion distortion produced during imaging is minimal.
-2. It should be noted that due to manufacturing tolerances and individual lens variations among different cameras, even when the camera models are identical, the intrinsic parameter matrix and distortion coefficients cannot be universally applied across cameras. The parameters provided in the examples are reference values only, which can produce approximate results on cameras of the same type. To achieve optimal results, these two sets of parameters must be obtained through self-calibration.
+2. It should be NOTEd that due to manufacturing tolerances and individual lens variations among different cameras, even when the camera models are identical, the intrinsic parameter matrix and distortion coefficients cannot be universally applied across cameras. The parameters provided in the examples are reference values only, which can produce approximate results on cameras of the same type. To achieve optimal results, these two sets of parameters must be obtained through self-calibration.
 3. To obtain the intrinsic parameter matrix and distortion coefficients of the camera, **camera calibration** is required. The most classic approach is the checkerboard calibration method.
 4. In this section, the camera calibration is performed based on the open-source project [dyfcalid/CameraCalibration](https://github.com/dyfcalid/CameraCalibration/). The source code for camera intrinsic parameter calibration can be found directly at the path [**Appendix\1. Camera Calibration Source Code\intrinsicCalib**](https://drive.google.com/drive/folders/1ti1NgtBHSXTALy8XQuxO3uH49ay9kqBe?usp=sharing), and VS Code can be opened from this path.
 5. Click the top menu bar, and navigate to **Terminal >** **New Terminal**.
@@ -3784,24 +3784,24 @@ pip install opencv-python
 
 7. Open the **Appendix\2. Calibration Checkerboard Electronic Version.pdf** file to view a 10 x 7 black-and-white checkerboard with 9 x 6 interior corners.
 
->[!note]
+>[!NOTE]
 >**The width and height of the checkerboard, expressed as interior corner counts, refer to the number of interior corners where black and white squares intersect. In both width and height dimensions, the interior corner count equals the number of squares minus one.**
 
 8. Power on the WonderMK module and switch to GUI mode.
 
->[!note]
+>[!NOTE]
 >**The specific operation method is detailed in [Section 1.8.2 Switching CanMV IDE Program Running Mode to GUI Mode](), and is not elaborated here.**
 
 9. Open the photo function icon in the GUI, point it at a black-and-white checkerboard, and take 30 image samples from different angles.
 
->[!note]
+>[!NOTE]
 >
 >* **When capturing, ensure each image includes the complete black-and-white checkerboard.**
 >* **When capturing, keep the image materials as simple as possible and avoid including too many other objects.**
 >* **Alternatively, print this file in A4 format and use the module to capture photos of the paper checkerboard. Ensure the paper is flat and not curved during capture.**
 
 10. After the capture is complete, connect the module to the computer using a Type-C cable, locate the saved image files in the module's **data\Photos** path, then copy and paste them to the **Appendix\1. Camera Calibration Source Code\intrinsicCalib\data** path.
->[!note]
+>[!NOTE]
 >**Before pasting, clear the existing image files in the Appendix\1. Camera Calibration Source Code\intrinsicCalib\data path.**
 
 <img class="common_img" src="../_static/media/chapter_9/section_33/media/image6.png" width="800px"   />
@@ -3809,13 +3809,13 @@ pip install opencv-python
 <img class="common_img" src="../_static/media/chapter_9/section_33/media/image7.png" width="800px"   />
 
 11. After completing the paste, rename the image assets in the path **Appendix\1. Camera Calibration Source Code\intrinsicCalib\data** with the unified name prefix **img_raw**.  
->[!note]  
+>[!NOTE]  
 >
 >**Examples of actual file naming include img_raw1.png and img_raw_1.png.**
 
 12. After completing the renaming, return to VS Code and enter the following command in the terminal to start camera calibration and output the corresponding parameters.
 
->[!note]
+>[!NOTE]
 >**For a detailed explanation of the intrinsicCalib.py file, including code comments and parameter definitions, refer to the original project [intrinsicCalib.ipynb](https://github.com/dyfcalid/CameraCalibration/blob/master/IntrinsicCalibration/intrinsicCalib.ipynb), which is not elaborated here.**
 
 
@@ -3841,7 +3841,7 @@ Locate the **34_rgb888_pnp_distance.py**  file in the [Source Code](https://driv
 
 ### 8.34.3 Program Outcome
 
->[!note]
+>[!NOTE]
 >
 >* **During actual operation, it is recommended to select a darker color for better recognition results.**
 >* **Before operation, the actual size of the detected color block must be measured and modified at the corresponding position in the example code. Otherwise, the measurement results will show obvious deviations. The modification position is detailed in point 9 of the program analysis below.**
@@ -3904,7 +3904,7 @@ kernel_size = 1
 
 7. The camera intrinsic matrix is defined. `camera_matrix` is a list of 9 elements, representing the 3 × 3 camera intrinsic matrix, stored in row-major order. The matrix contains parameters such as focal lengths `fx = 268.95` and `fy = 358.13`, and principal point coordinates `cx = 154.71` and `cy = 125.79`. These parameters are obtained through camera calibration and are used to convert pixel coordinates to coordinates in the normalized camera coordinate system.
 
->[!note]
+>[!NOTE]
 >**The method for calculating and obtaining the camera intrinsic matrix and the distortion coefficients mentioned below is described in [8.33.5 Course Extension](#p8-33-5). The parameters provided here are test values pre-calculated by the company and can be used directly.**
 
 
@@ -4018,7 +4018,7 @@ This experiment is based on the MicroPython platform and uses the `cv_lite` exte
 Locate the **35_rgb888_pnp_distance_from_corners.py**  file in the [Source Code](https://drive.google.com/drive/folders/1v2sB_MTmlI0OywulR90u4EF6QBqIdRYO?usp=sharing) folder under the same directory as this document. For detailed download steps, refer to [8.3 Program Download](#anther8.3).
 
 ### 8.35.3 Program Outcome
->[!note]
+>[!NOTE]
 >* **During actual operation, a darker color is recommended for better recognition performance.**
 >* **Before running, the actual size of the detected color block must be measured manually and modified at the corresponding position in the example code. Otherwise, the measurement results will show significant deviation. The modification position is detailed in point 8 of the program analysis below.**
 
@@ -4072,7 +4072,7 @@ sensor.run()
 
 6. Camera intrinsic matrix is defined. `camera_matrix` is a list of 9 elements representing a 3 × 3 camera intrinsic matrix stored in row-major order. The matrix contains parameters such as the focal length `fx = 268.95` and `fy = 358.13`, and the principal point coordinates with `cx = 154.71` and `cy = 125.79`. These parameters are obtained through camera calibration using a checkerboard calibration board and are used to convert pixel coordinates into coordinates in the normalized camera coordinate system. This matrix is a key input to the PnP algorithm.
 
->[!note]
+>[!NOTE]
 >**The calculation method for the camera intrinsic matrix and the distortion coefficients mentioned below is detailed in [8.33.5 Course Extension](#p8-33-5). The parameters here are test values pre-calculated by the company and can be used directly.**
 
 
@@ -4111,7 +4111,7 @@ while True:
     clock.tick()
 ```
 
-11. A frame is captured from the camera and converted to NumPy array format. `sensor.snapshot()` acquires the current frame image and returns an image object. `img.to_numpy_ref()` converts the image data to a ulab ndarray reference in HWC format. HWC denotes Height × Width × Channels. This function generates a 240 × 320 × 3 three-dimensional array for subsequent numerical computation.
+11. A frame is captured from the camera and converted to NumPy array format. `sensor.snapshot()` acquires the current frame image and returns an image object. `img.to_numpy_ref()` converts the image data to a ulab ndarray reference in HWC format. HWC deNOTEs Height × Width × Channels. This function generates a 240 × 320 × 3 three-dimensional array for subsequent numerical computation.
 
 ```python
 img = sensor.snapshot()

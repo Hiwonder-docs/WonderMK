@@ -60,7 +60,7 @@ Flashing the image formats the SD card, so any data on the SD card should be bac
 
 2) Select the corresponding drive letter. If the SD card drive letter is uncertain, remove the card first and open **This PC**. When the card reader is inserted, the newly detected drive letter is the SD card drive letter.
 
->[!note]
+>[!NOTE]
 >
 >**If the SD card is detected by the system with multiple drive letters, select any one of them.**
 

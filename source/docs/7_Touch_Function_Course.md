@@ -66,7 +66,7 @@ After connection, drag the script to the code editing area of CanMV IDE K230. Th
 
 <img class="common_img" src="../_static/media/chapter_2/section_1/media/image11.png"  />
 
->[!note]
+>[!NOTE]
 >**With this download method, the WonderMK vision module will run the MicroPython file after power-on, enabling offline operation without connection.**
 
 
