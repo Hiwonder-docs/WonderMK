@@ -1257,7 +1257,7 @@ class FaceDetApp(AIBase):
 The WonderMK vision module program supports two operating modes: online operation and offline operation. The following uses the script **FPIOA.py** as an example.
 
 **Online operation**:
-After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="..\_static\media\chapter_2\section_1\media\image7.png"   class="inline-icon" /> at the bottom left corner to execute the program online, as shown in the figure below.
+After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="..\_static\media\chapter_2\section_1\media\image7.png"   class="inline-icon" />  at the bottom left corner to execute the program online, as shown in the figure below.
 
 > [!NOTE]
 >
@@ -2915,7 +2915,7 @@ if __name__=="__main__":
 The WonderMK vision module program supports two operating modes: online operation and offline operation. The following uses the script **FPIOA.py** as an example.
 
 **Online operation**:
-After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img src="..\_static\media\chapter_2\section_1\media\image7.png" class="inline-icon" />at the bottom left corner to execute the program online, as shown in the figure below.
+After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img src="..\_static\media\chapter_2\section_1\media\image7.png" class="inline-icon" />  at the bottom left corner to execute the program online, as shown in the figure below.
 
 > [!NOTE]
 >
@@ -3397,7 +3397,7 @@ if __name__ == "__main__":
 The WonderMK vision module program supports two operating modes: online operation and offline operation. The following uses the script **FPIOA.py** as an example.
 
 **Online operation**:
-After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" /> at the bottom left corner to execute the program online, as shown in the figure below.
+After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" />  at the bottom left corner to execute the program online, as shown in the figure below.
 
 > [!NOTE]
 >
@@ -3868,7 +3868,7 @@ If the connection exceeds 10 seconds, it is a connection failure. Click the canc
 The WonderMK vision module program supports two operating modes: online operation and offline operation. The following uses the script **FPIOA.py** as an example.
 
 **Online operation**:
-After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" /> at the bottom left corner to execute the program online, as shown in the figure below.
+After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" />  at the bottom left corner to execute the program online, as shown in the figure below.
 
 > [!NOTE]
 >

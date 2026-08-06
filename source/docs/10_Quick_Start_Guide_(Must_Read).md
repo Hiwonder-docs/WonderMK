@@ -1,6 +1,6 @@
 # Quick Start Guide (Must Read)
 
-## 1. Documentation Directory
+## 10.1 Documentation Directory
 
 <img class="common_img" src="../_static/media/chapter_0/media/image1.png"  width="400px"/>
 
@@ -14,7 +14,7 @@
 
    
 
-## 2. Key Tutorials Directory
+## 10.2 Key Tutorials Directory
 
 This content is the course directory within **1. Tutorials**.
 
@@ -48,7 +48,7 @@ This content is the course directory within **1. Tutorials**.
 
     <img class="common_img" src="../_static/media/chapter_0/media/image9.png"  width="400px"/>
 
-## 3. Learning Path
+## 10.3 Learning Path
 
 To facilitate efficient learning and mastery of the K230 development board, the following step-by-step learning path is recommended.
 

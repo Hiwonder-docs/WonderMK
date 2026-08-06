@@ -1,8 +1,8 @@
-# 1. K230 Vision Module Test Instructions
+# 9. K230 Vision Module Test Instructions
 
-## 1.1 Image Flashing
+## 9.1 Image Flashing
 
-### 1.1.1 Preparation
+### 9.1.1 Preparation
 
 Flashing the image formats the SD card, so any data on the SD card should be backed up in advance. Prepare a card reader, one 32 GB SD card (8 GB or larger recommended), and a networked computer. Then insert the SD card into the card reader and connect it to any USB port on the computer.
 
@@ -10,7 +10,7 @@ Flashing the image formats the SD card, so any data on the SD card should be bac
 
 <img  class="common_img"   src="../_static/media/chapter_1/section_1/media/image3.png" width="100px" />
 
-### 1.1.2 Installation of the SD Card Formatting Tool
+### 9.1.2 Installation of the SD Card Formatting Tool
 
 1) First install the SD card formatting tool, **SD Card Formatter**. The tool can be found in [**2. Softwares\ 2.2 SD Card Formatting Tool**](https://drive.google.com/drive/folders/1UiES7iQSwXDL-qLF4ZDXb0uDkfOd-rc2?usp=sharing).
 
@@ -52,7 +52,7 @@ Flashing the image formats the SD card, so any data on the SD card should be bac
 
 <img class="common_img" src="../_static/media/chapter_1/section_1/media/image13.png"  />
 
-### 1.1.3 Formatting an SD Card
+### 9.1.3 Formatting an SD Card
 
 1. Insert the SD card into the card reader, then connect the card reader to any USB port on the computer. Open the formatting tool **SD Card Formatter** <img src="../_static/media/chapter_1/section_1/media/image14.png"  />. 
 
@@ -78,7 +78,7 @@ Flashing the image formats the SD card, so any data on the SD card should be bac
 
 <img class="common_img" src="../_static/media/chapter_1/section_1/media/image19.png"  />
 
-### 1.1.4 Firmware Flashing
+### 9.1.4 Firmware Flashing
 
 1) Insert the formatted SD card into a card reader. Then connect the card reader to any USB port on the computer. Open the **rufus** image burning tool located at the path **[2. Softwares\2.4 Image Flashing Tool](https://drive.google.com/drive/folders/1Sy2MA3_N996iB_BB1iBcqo5pEYB3F3-L?usp=sharing)**.
 
@@ -112,7 +112,7 @@ Flashing the image formats the SD card, so any data on the SD card should be bac
 
 <img class="common_img" src="../_static/media/chapter_1/section_1/media/image27.png"  />
 
-### 1.1.5 System Files
+### 9.1.5 System Files
 
 1. Insert the SD card into the vision module and connect it to the computer. Open **This PC**. The CanMV WonderMK system has a built-in file system, and the CanMV device can be found after connecting to the computer, as shown below.
 
@@ -128,9 +128,9 @@ Flashing the image formats the SD card, so any data on the SD card should be bac
 
 4. The **data** drive letter is the remaining available space of the SD card.
 
-## 1.2 Test Procedure
+## 9.2 Test Procedure
 
-### 1.2.1 First Boot Process Interface
+### 9.2.1 First Boot Process Interface
 
 1. Insert the SD card flashed with the image into the module, connect the module to power with a Type-C cable, select the module working language, and click **Next**. The first boot takes some time, and the screen starts loading the interface after about half a minute.
 
@@ -146,7 +146,7 @@ Flashing the image formats the SD card, so any data on the SD card should be bac
 
 
 
-### 1.2.2 System Information Display Area
+### 9.2.2 System Information Display Area
 
 1. SD: 0.7% SD card usage.
 2. MEM: 15.1% system RAM usage.
@@ -156,7 +156,7 @@ Flashing the image formats the SD card, so any data on the SD card should be bac
 
 
 
-### 1.2.3 System Testing
+### 9.2.3 System Testing
 
 <p id="anther1.3.4"></p>
 

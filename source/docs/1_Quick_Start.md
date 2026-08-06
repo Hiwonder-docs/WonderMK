@@ -28,7 +28,6 @@
 > [!NOTE]
 >
 > **Those who purchased the SD card version can skip this step, as the SD card is pre-flashed with the image at the factory.**
-
 ### 1.2.1 Preparation
 
 As flashing the image will format the SD card, back up any data on the card in advance. Prepare a card reader, a 32 GB SD card, 8 GB or larger recommended, and a computer with Internet access. Then insert the SD card to the card reader and connect the card reader to any USB port on the computer.
