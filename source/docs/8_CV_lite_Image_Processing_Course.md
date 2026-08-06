@@ -3809,8 +3809,7 @@ pip install opencv-python
 <img class="common_img" src="../_static/media/chapter_9/section_33/media/image7.png" width="800px"   />
 
 11. After completing the paste, rename the image assets in the path **Appendix\1. Camera Calibration Source Code\intrinsicCalib\data** with the unified name prefix **img_raw**.  
-> [!Note]  
->
+> [!Note]
 >**Examples of actual file naming include img_raw1.png and img_raw_1.png.**
 
 12. After completing the renaming, return to VS Code and enter the following command in the terminal to start camera calibration and output the corresponding parameters.

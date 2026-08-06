@@ -20,6 +20,6 @@ WonderMK
    docs/7_Touch_Function_Course.md
    docs/8_CV_lite_Image_Processing_Course.md
    docs/9_K230_Vision_Module_Test_Instructions.md
-   docs/10_Quick_Start_Guide_(Must_Read).md
+   docs/10_Quick_Start_Guide_Must_Read.md
    docs/Appendix.md
    Download <https://drive.google.com/drive/folders/1NDtM3609N5Q0PYVI-ImxerHnnlNXeIHu?usp=sharing >
