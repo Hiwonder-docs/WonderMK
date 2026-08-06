@@ -25,7 +25,7 @@
 
 ## 1.2 Image Flashing
 
-> [!NOTE]
+> [!Note]
 >
 > **Those who purchased the SD card version can skip this step, as the SD card is pre-flashed with the image at the factory.**
 ### 1.2.1 Preparation
@@ -86,7 +86,7 @@ As flashing the image will format the SD card, back up any data on the card in a
 
 2) Select the corresponding drive letter. If the SD card drive letter is unknown, remove the card and open **This PC**. After inserting the card reader, the newly detected drive letter is the SD card drive letter.
 
->[!NOTE]
+>[!Note]
 >
 >**If the SD card is detected by the system with multiple drive letters, select any one of them.**
 
@@ -162,7 +162,7 @@ As flashing the image will format the SD card, back up any data on the card in a
 
 <img src="../_static/media/chapter_1/section_1/media/image56.png" class="common_img" style="width:500px"/>
 
-> [!NOTE]
+> [!Note]
 >
 > **The module working language can be switched independently during later use. See [1.3.4 System Settings and Test](#anther1.3.4) for details.**
 
@@ -170,7 +170,7 @@ As flashing the image will format the SD card, back up any data on the card in a
 
 <img src="../_static/media/chapter_1/section_1/media/image57.png" class="common_img" style="width:500px"/>
 
-> [!NOTE]
+> [!Note]
 >
 > **Tap "Skip" to proceed without network configuration. In this case, the module can use offline functions except "Large AI Model". Later networks can be connected or switched independently. See [1.3.4 System Settings and Test](#anther1.3.4) for details.**
 
@@ -204,7 +204,7 @@ As flashing the image will format the SD card, back up any data on the card in a
 
 ### 1.3.3 AI Vision and Large AI Model
 
-> [!NOTE]
+> [!Note]
 >
 > * **Unless otherwise specified, each function interface in this section is accessed by tapping the screen icon and exited by swiping up from the bottom of the screen.**
 > * **This section provides only a brief introduction. The functions can be explored independently. Detailed usage instructions for specific functions are provided later.**
@@ -236,7 +236,7 @@ System files can be viewed by swiping up or down the screen to browse or tapping
 
 Check the image files saved in the **data\Photos** directory of the WonderMK vision module. If multiple captured image files are saved, swipe left or right on the screen to switch to the previous or next image.
 
-> [!NOTE]
+> [!Note]
 >
 > * **If no captured images are saved, the module displays no images found in the album folder.**
 > * **The album opens the image file with the earliest creation date by default. To view the latest image, swipe right.**
@@ -305,7 +305,7 @@ Click the shutter icon ① in the figure below to save the currently displayed f
 
 7. Tap the microphone icon in the lower left corner to test the MIC and external speaker of the WonderMK vision module.
 
-> [!NOTE]
+> [!Note]
 >
 > * **If an external speaker is not configured, skip this step.**
 >
@@ -436,7 +436,7 @@ This section uses the CanMV K230 IDE for the first experiment to light up the RG
 
 <img class="common_img" src="../_static/media/chapter_1/section_4/media/image6.png"  />
 
-> [!NOTE]
+> [!Note]
 >
 > **Connection Failure Causes and Solutions:**
 >
@@ -452,7 +452,7 @@ The WonderMK vision module program has two operation modes: **Online Operation**
 
 After connection, drag the program **rgb_demo.py** to the CanMV IDE K230 code editing area. Then click the run button <img  src="../_static/media/chapter_1/section_4/media/image7.png"   class="inline-icon" /> in the lower left corner to run the program online, as shown below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved in the vision module.**
 
@@ -482,7 +482,7 @@ The RGB LED on the WonderMK vision module lights up in the sequence of blue, gre
 
 ## 1.7 REPL Serial Port Interactive Debugging
 
-> [!NOTE]
+> [!Note]
 >
 > **REPL is a specific MicroPython feature. Since most IDEs have integrated serial terminal output functionality, this feature is not required in most cases.**
 
@@ -549,7 +549,7 @@ print("Hello Hiwonder!")
 
 ### 1.8.1 Switch GUI Mode to CanMV IDE Program Running Mode
 
-> [!NOTE]
+> [!Note]
 >
 > * **In GUI mode, to run a program in CanMV IDE, wait for the offline program main.py to finish executing before running the program in CanMV IDE.**
 
@@ -571,7 +571,7 @@ print("Hello Hiwonder!")
 
 ### 1.8.2 Switch CanMV IDE Program Running Mode to GUI Mode
 
-> [!NOTE]
+> [!Note]
 >
 > * **To restore the GUI mode in the CanMV IDE program running mode, restore the main.py file to the CanMV/sdcard path.**
 

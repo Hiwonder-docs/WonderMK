@@ -60,7 +60,7 @@ Flashing the image formats the SD card, so any data on the SD card should be bac
 
 2) Select the corresponding drive letter. If the SD card drive letter is uncertain, remove the card first and open **This PC**. When the card reader is inserted, the newly detected drive letter is the SD card drive letter.
 
->[!NOTE]
+>[!Note]
 >
 >**If the SD card is detected by the system with multiple drive letters, select any one of them.**
 
@@ -178,7 +178,7 @@ Clicking **sdcard** displays the system file list.
 
 Check the image files saved in the **data\Photos** directory of the WonderMK vision module. If multiple captured image files are saved, swipe left or right on the screen to switch to the previous or next image.
 
-> [!NOTE]
+> [!Note]
 >
 > * **If no captured images are saved, the module displays no images found in the album folder.**
 > * **The album opens the image file with the earliest creation date by default. To view the latest image, swipe right.**

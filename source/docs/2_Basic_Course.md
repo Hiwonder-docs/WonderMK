@@ -30,7 +30,7 @@
 
 
 
-> [!NOTE]
+> [!Note]
 >
 > **Connection failure causes and solutions:**
 >
@@ -46,7 +46,7 @@ The WonderMK vision module program has two operation modes: **Online Operation**
 
 Connect the device, and then drag the program to the CanMV IDE K230 code editing area. Next, click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" /> at the bottom left corner to run the program online, as shown below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved in the vision module.**
 
@@ -261,7 +261,7 @@ Find the **UART.py** file in the [Source Code](https://drive.google.com/drive/fo
 
 ### 2.4.3 Program Outcome
 
-> [!NOTE]
+> [!Note]
 >
 > * **Prepare a USB to TTL module and connect it to the WonderMK vision module as shown below.**
 >
@@ -410,7 +410,7 @@ This experiment uses **WonderMK as the IIC slave** and an external **ESP32 as th
 
 <img class="common_img" src="../_static/media/chapter_2/section_4/media/image007.png" width="800px"   />
 
-> [!NOTE]
+> [!Note]
 >
 > - **Pin Descriptions:** 
 >
@@ -521,7 +521,7 @@ This experiment demonstrates how to use SPI to communicate with an external Flas
 
 This experiment introduces SPI pin multiplexing configuration, basic transmission and reception procedures, and the method to verify SPI communication by reading the chip ID.
 
-> [!NOTE]
+> [!Note]
 >
 > **The WonderMK vision module integrates three SPI hardware modules internally, supporting chip select polarity configuration and adjustable clock rates.**
 
@@ -541,7 +541,7 @@ The SPI interface communicates with external devices. Specifically, the program 
 
 <img class="common_img" src="../_static/media/chapter_2/section_3/media/image22.png" width="800px"   />
 
-> [!NOTE]
+> [!Note]
 >
 > * **No electrical connection exists between SPI signals and GPIO32 through GPIO35. Only the interface and ground reference are shared.**
 > * **That is, GPIO15 and GPIO32, GPIO14 and GPIO33, GPIO18 and GPIO34, GPIO17 and GPIO35 share the same interface.**
@@ -642,7 +642,7 @@ This experiment demonstrates how to use PWM to control a buzzer on the WonderMK 
 
 This experiment helps understand the basic usage of PWM and how frequency changes affect the buzzer tone. A higher frequency generally produces a higher pitched tone. The duty cycle controls the ratio of high to low levels in the PWM output. In this experiment, set the duty cycle to 50% to keep the buzzer sounding steadily.
 
-> [!NOTE]
+> [!Note]
 >
 > **The WonderMK Vision Module contains two PWM hardware modules, each with three output channels. The output frequency of each module is adjustable, but the three channels share the same clock, while the duty cycle can be adjusted independently. Therefore, channels 0, 1, and 2 output the same frequency, and channels 3, 4, and 5 also output the same frequency.**
 
@@ -717,7 +717,7 @@ This experiment demonstrates how to use the RTC real-time clock function on the 
 
 This experiment introduces the basic usage flow of the RTC and the representation of time parameters such as date, day of the week, hour, minute, and second in the program. The RTC is commonly used in scenarios requiring timestamp recording, scheduled task execution, and log time information generation. It is one of the common basic functions in embedded systems.
 
-> [!NOTE]
+> [!Note]
 >
 > **The WonderMK vision module provides an RTC real-time clock module for setting and obtaining the current system time.**
 
@@ -759,7 +759,7 @@ This experiment demonstrates how to use the WDT (watchdog timer) on the WonderMK
 
 This experiment introduces the basic principle of the watchdog timer for monitoring program operation status and automatically restarting the system when a program exception occurs.
 
-> [!NOTE]
+> [!Note]
 >
 > **The WonderMK vision module integrates two WDT hardware modules to ensure system restart when the application crashes and enters an unrecoverable state. After the WDT is started, if the hardware does not perform a periodic watchdog feed during operation, the system will automatically reset upon timeout.**
 
@@ -807,7 +807,7 @@ This experiment demonstrates how to combine a Timer and PWM to control a buzzer 
 
 This experiment introduces the basic usage of timer callbacks and how to control a buzzer output using PWM.
 
-> [!NOTE]
+> [!Note]
 >
 > **The WonderMK vision module contains six Timer hardware modules internally, with a minimum timing period of 1 μs.**
 
@@ -884,7 +884,7 @@ tim.init(freq=1, mode=Timer.PERIODIC, callback=led_toggle)
 
 This experiment uses the WonderMK vision module to demonstrate how to perform frequency analysis on a signal using the FFT feature in MicroPython. The program first generates a set of simulated signal data composed of multiple cosine waves with different frequencies and amplitudes. Then the program performs an FFT operation on this data to convert the original signal from time domain variation to frequency domain distribution. Through this experiment, the frequency components contained in the signal and the most prominent frequency component can be observed. The basic function of FFT is learned and understood: decompose a complex signal to analyze its frequency components.
 
-> [!NOTE]
+> [!Note]
 >
 > **The FFT (Fast Fourier Transform) module performs a Fourier transform on input data and returns the corresponding frequency amplitudes. Through FFT operation, a time domain signal is converted into a frequency domain signal, facilitating analysis of the signal frequency components.**
 
@@ -1037,7 +1037,7 @@ This experiment demonstrates how to use `uhashlib` module on the WonderMK vision
 
 This experiment introduces the basic usage of the SHA256 digest algorithm and the role of `update()` and `digest()` in the hash calculation process.
 
-> [!NOTE]
+> [!Note]
 >
 > **The WonderMK vision module integrates a SHA256 acceleration unit that supports efficient SHA256 hash calculation through the `uhashlib` module.**
 
@@ -1127,7 +1127,7 @@ This experiment demonstrates how to use `ucryptolib` for AES encryption and decr
 
 This experiment introduces the basic flow of AES symmetric encryption and the relationships among the key, initialization vector, plaintext padding, encryption, and decryption.
 
-> [!NOTE]
+> [!Note]
 >
 > **The WonderMK vision module integrates a built-in encryption and decryption algorithm accelerator that supports AES algorithm encryption and decryption operations.**
 
@@ -1246,7 +1246,7 @@ _thread.start_new_thread(func,("2",)) # Start thread 2, the argument must be a t
 
 This experiment demonstrates how to perform basic read and write operations on an SD card file using Python in the WonderMK vision module. The program creates a text file named **data_log.txt** in the **sdcard** directory, writes the string hello hiwonder into it, then opens the file again to read and print the content. This experiment helps to learn how to use file paths, the process of writing and reading text files, and the role of the `with open(...)`  structure in file operations. The with statement automatically closes the file after reading and writing operations are finished, thus preventing incomplete data saving or file resource occupation caused by forgetting to close the file.
 
-> [!NOTE]
+> [!Note]
 >
 > **Before the experiment, ensure the module is properly inserted and the SD card is mounted. Otherwise, the /sdcard/data_log.txt path may be inaccessible, causing a file open failure error in the program. When opening a file in write mode `'w'`, if the target file already exists, its original content is cleared and rewritten. Therefore, do not use important data files directly in this experiment. Keep the file path and name correct. During the experiment, do not remove the SD card while the program is writing to a file to avoid file corruption or data loss.**
 

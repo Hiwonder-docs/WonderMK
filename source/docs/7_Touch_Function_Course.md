@@ -29,7 +29,7 @@
 
 <img class="common_img" src="../_static/media/chapter_2/section_1/media/image6.png"  />
 
-> [!NOTE]
+> [!Note]
 >
 > **Connection failure causes and solutions:**
 >
@@ -47,7 +47,7 @@ The K230 program supports two operation modes: online operation and offline oper
 
 After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="../_static/media/chapter_7/section_1/media/image7.png"   class="inline-icon" /> at the bottom left corner to execute the program online, as shown in the figure below.
 
-> [!NOTE]
+> [!Note]
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved to the vision module.**
 
 <img class="common_img" src="../_static/media/chapter_2/section_1/media/image8.png"  />
@@ -66,7 +66,7 @@ After connection, drag the script to the code editing area of CanMV IDE K230. Th
 
 <img class="common_img" src="../_static/media/chapter_2/section_1/media/image11.png"  />
 
->[!NOTE]
+>[!Note]
 >**With this download method, the WonderMK vision module will run the MicroPython file after power-on, enabling offline operation without connection.**
 
 

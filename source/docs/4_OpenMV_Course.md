@@ -39,7 +39,7 @@ The WonderMK vision module program supports two operation modes: online operatio
 
 Connect the device, then drag the script to the CanMV IDE K230 code editing area. Next, click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" /> at the bottom left corner to run the program online, as shown below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved to the vision module.**
 
@@ -67,7 +67,7 @@ With this download method, the WonderMK vision module will run the MicroPython f
 
 <p id ="anther4.1.1.3"></p>
 
-> [!NOTE]
+> [!Note]
 >
 > **Next take modifying the red threshold in the file Single_color_recognition.py as an example.**
 
@@ -95,7 +95,7 @@ Place the corresponding color blocks in front of the lens. Then click the **Disa
 
 3) Drag the slider so that the processed image identifies only the color expected to be recognized. In the recognition result on the right, only the image area of the expected color appears white, while all other areas appear black.
 
-> [!NOTE]
+> [!Note]
 >
 > **The black area indicates unrecognized regions where the current LAB thresholds do not detect the color of these areas. The white area indicates recognized regions where the current LAB thresholds can detect the color of these areas.**
 
@@ -1024,7 +1024,7 @@ The WonderMK vision module program supports two operating modes: online operatio
 **Online operation**:
 After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" /> at the bottom left corner to execute the program online, as shown in the figure below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved in the vision module.**
 
@@ -1667,7 +1667,7 @@ The WonderMK vision module program has two operation modes: online operation and
 **Online operation**:
 After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" /> at the bottom left corner to execute the program online, as shown in the figure below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved in the vision module.**
 
@@ -2743,7 +2743,7 @@ The WonderMK vision module program supports two operation modes: online operatio
 
 Connect the device, then drag the script to the CanMV IDE K230 code editing area. Next, click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" />  at the bottom left corner to run the program online, as shown below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved to the vision module.**
 

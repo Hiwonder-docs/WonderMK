@@ -38,7 +38,7 @@ The WonderMK vision module program has two operation modes: online operation and
 **Online operation**:
 Connect the device, then drag the script to the CanMV IDE K230 code editing area. Next, click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" />  at the bottom left corner to run the program online, as shown below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved to the vision module.**
 
@@ -1259,7 +1259,7 @@ The WonderMK vision module program supports two operating modes: online operatio
 **Online operation**:
 After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="..\_static\media\chapter_2\section_1\media\image7.png"   class="inline-icon" />  at the bottom left corner to execute the program online, as shown in the figure below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved to the vision module.**
 
@@ -1795,7 +1795,7 @@ The WonderMK vision module program supports two operating modes: online operatio
 **Online operation**:
 After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="..\_static\media\chapter_2\section_1\media\image7.png"   class="inline-icon" />  at the bottom left corner to execute the program online, as shown in the figure below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved to the vision module.**
 
@@ -2917,7 +2917,7 @@ The WonderMK vision module program supports two operating modes: online operatio
 **Online operation**:
 After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img src="..\_static\media\chapter_2\section_1\media\image7.png" class="inline-icon" />  at the bottom left corner to execute the program online, as shown in the figure below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved to the vision module.**
 
@@ -3399,7 +3399,7 @@ The WonderMK vision module program supports two operating modes: online operatio
 **Online operation**:
 After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" />  at the bottom left corner to execute the program online, as shown in the figure below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved to the vision module.**
 
@@ -3870,7 +3870,7 @@ The WonderMK vision module program supports two operating modes: online operatio
 **Online operation**:
 After connection, drag the script to the code editing area of CanMV IDE K230. Then click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" />  at the bottom left corner to execute the program online, as shown in the figure below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved to the vision module.**
 
@@ -5454,7 +5454,7 @@ conda activate yolov8
 
 ##### 5.8.2.2.4 Creating and Switching Directories
 
-> [!NOTE]
+> [!Note]
 >
 > **Why create and switch folders on the disk？**
 >
@@ -5498,7 +5498,7 @@ If a message similar to `git version 2.x.x` appears, it indicates successful ins
 
 ##### 5.8.2.2.6 Installing YOLOv8 and Its Dependencies
 
-> [!NOTE]
+> [!Note]
 >
 > **Perform the corresponding installation steps based on the actual hardware according to the document.**
 
@@ -5597,7 +5597,7 @@ This project uses the **[Oxford-IIIT Pet Dataset](https://www.robots.ox.ac.uk/~v
 
 #### 5.8.3.1 Dataset Download
 
-> [!NOTE]
+> [!Note]
 >
 > * **Dataset download can be performed via direct web link or command line.**
 > * **Alternatively, navigate to the dataset folder in the same directory to obtain the provided dataset.**
@@ -5606,7 +5606,7 @@ This project uses the **[Oxford-IIIT Pet Dataset](https://www.robots.ox.ac.uk/~v
 
 * **Create and Switch to Directory**
 
-> [!NOTE]
+> [!Note]
 >
 > **Before downloading the dataset, create and switch to the corresponding directory.**
 
@@ -5682,7 +5682,7 @@ curl -L -O https://www.robots.ox.ac.uk/~vgg/data/pets/data/annotations.tar.gz
 
 #### 5.8.3.2 Dataset Extraction
 
-> [!NOTE]
+> [!Note]
 >
 > **Decompression takes time. Please wait patiently.**
 
@@ -5793,7 +5793,7 @@ yolo predict model="E:\dog_and_cat_detection\ultralytics\runs\detect\runs\train\
 
 ### 5.8.5 Converting the Trained Model to kmodel Recognizable by K230
 
-> [!NOTE]
+> [!Note]
 >
 > **Before converting to the `kmodel` model, the `pt` model must first be converted to the `onnx` model.**
 
@@ -5801,7 +5801,7 @@ yolo predict model="E:\dog_and_cat_detection\ultralytics\runs\detect\runs\train\
 
 Run the following command. 
 
-> [!NOTE]
+> [!Note]
 >
 > **`Ultralytics` automatically detects and installs missing dependencies in the environment. If the process appears stuck, wait patiently.**
 

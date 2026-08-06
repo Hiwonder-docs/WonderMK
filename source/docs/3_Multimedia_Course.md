@@ -37,7 +37,7 @@ The WonderMK vision module program has two operation modes: **Online Operation**
 
 After connection, drag the program to the CanMV IDE K230 code editing area. Next, click the run icon <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" /> at the bottom left corner to run the program online, as shown below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved in the vision module.**
 
@@ -252,7 +252,7 @@ Find the file **3.3.1 Audio recording.py** in the [Source Code](https://drive.go
 
 After the program starts, the module automatically records for 5 seconds and then the recording file is automatically saved.
 
-> [!NOTE]
+> [!Note]
 >
 > **An external speaker is required for audio playback.**
 >
@@ -349,7 +349,7 @@ Find the **3.3.2 play_audio.py** file in the folder [Source Code](https://drive.
 
 After program startup, the system checks if the playback file exists. If it exists, the program opens the file, performs audio playback, releases resources, and finally closes the file.
 
-> [!NOTE]
+> [!Note]
 >
 > **An external speaker is required for audio playback.**
 >
@@ -450,7 +450,7 @@ Navigate to the **3.3.3 keyword_spotting.py** file inside the [Source Code](http
 
 After the program starts, the module enters silent listening mode. Upon detection of the designated voice, it plays the voice response “I am here” and resumes listening. When the program is closed, occupied resources are released.
 
-> [!NOTE]
+> [!Note]
 >
 > **Say the wake word in a quiet environment with the module as close as possible when waking it up.**
 
@@ -797,7 +797,7 @@ Locate the file **3.5.2 Video_play.py** in the [Source Code](https://drive.googl
 
 The screen lights up with the image displayed, and audio and video playback are synchronized. Once playback completion is detected, the system automatically stops and exits.
 
-> [!NOTE]
+> [!Note]
 >
 > **An external speaker is required for audio playback.**
 >
@@ -966,7 +966,7 @@ An LVGL program typically consists of four steps:
 
 #### 3.6.1.3 Quick Start with LVGL
 
-> [!NOTE]
+> [!Note]
 >
 > * **The program below only renders the LVGL drawn interface onto a 320 x 240 LCD. UI controls have not been implemented yet. It currently serves as an LVGL empty shell runtime environment with a blank display.**
 >
@@ -1136,7 +1136,7 @@ This section describes how to create buttons and handle button click events in L
 
 #### 3.6.2.1 LVGL Button Program Analysis
 
-> [!NOTE]
+> [!Note]
 >
 > * **This section covers LVGL button creation. The content of this section only adds button creation to the previous section program. The previous section program can be reused.**
 > * **Open the 01.start.py program from the previous section or directly open 02.lvgl_button.py to start learning quickly.**
@@ -1266,7 +1266,7 @@ This section describes how to create a slider and handle its slide event in LVGL
 
 #### 3.6.3.2 LVGL Slider Program Analysis
 
-> [!NOTE]
+> [!Note]
 >
 > * **This section tutorial covers LVGL slider creation. The content only adds slider creation to the first section tutorial. The program from the first section can be reused.**
 > * **Open the program 01.start.py from the previous section or directly open the 03.lvgl_slider.py file quick start to begin learning.**
@@ -1391,7 +1391,7 @@ This section covers LVGL image display.
 
 #### 3.6.4.1 LVGL Image Display Program Analysis
 
-> [!NOTE]
+> [!Note]
 >
 > * **This section tutorial covers image display in LVGL. The content of this section only adds image display to the first course. The program from the first course can be reused.**
 > * **Open the program from the previous course in 01.start.py or directly open 04.lvgl_image.py to start learning quickly.**
@@ -1462,7 +1462,7 @@ This section describes the LVGL touch keyboard.
 
 #### 3.6.5.1 LVGL Touch Keyboard Program Analysis
 
-> [!NOTE]
+> [!Note]
 >
 > * **This section tutorial covers the LVGL touch keyboard. The content of this section only adds the LVGL touch keyboard to the first section course. The program from the first section can be reused.**
 > * **Open the program 01.start.py from the previous section or directly open the file 05.lvgl_keyboard.py to start learning.**
@@ -1607,7 +1607,7 @@ if __name__ == "__main__":
 
 This section describes how to create an LVGL Chinese font library and display Chinese and English text on the screen.
 
-> [!NOTE]
+> [!Note]
 >
 > **In the LVGL features and components introduced earlier, the default font has been used throughout. However, the default font does not support Chinese character display. To properly display Chinese characters, a custom font library must be generated.**
 
@@ -1615,7 +1615,7 @@ This section describes how to create an LVGL Chinese font library and display Ch
 
 1. Prepare a font file before generating the font. Save the font file in TTF or WOFF format as the target style for the font library. In this section, Source Han Sans is used as an example.
 
-> [!NOTE]
+> [!Note]
 >
 > **SourceHanSansSC-Normal-Min.ttf is a lightweight font file of Source Han Sans Simplified Chinese. Source Han Sans is a free commercial font fully developed by Adobe + Google.**
 >
@@ -1655,7 +1655,7 @@ it helps users better learn artificial intelligence knowledge and robotics techn
 
 #### 3.6.6.2 Font Display Program Analysis
 
-> [!NOTE]
+> [!Note]
 >
 > * **This section covers LVGL font display. The content of this section only adds font display to the first section tutorial. The program from the first section can be reused.**
 > * **Open the program 01.start.py from the previous section or directly open the file 06.lvgl_font.py to begin learning.**

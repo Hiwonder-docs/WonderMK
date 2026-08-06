@@ -36,7 +36,7 @@ The WonderMK vision module program has two operation modes: online operation and
 **Online operation**:
 Connect the device, then drag the script to the CanMV IDE K230 code editing area. Next, click the run button <img   src="../_static/media/chapter_2/section_1/media/image7.png"   class="inline-icon" />  at the bottom left corner to run the program online, as shown below.
 
-> [!NOTE]
+> [!Note]
 >
 > **If the above program runs, the program will be lost after disconnection or shutdown and will not be saved to the vision module.**
 
@@ -66,7 +66,7 @@ With this download method, the WonderMK vision module will run the MicroPython f
 
 This experiment utilizes the MicroPython network library to enable automatic connection of the device to a specified WiFi hotspot. By configuring the wireless network name and password, the program controls the development board to connect to the local area network in STA mode and performs connection status detection and timeout handling during the process.
 
-> [!NOTE]
+> [!Note]
 >
 > **The WiFi information in the sample code must be modified according to the actual situation before running the program.**
 
